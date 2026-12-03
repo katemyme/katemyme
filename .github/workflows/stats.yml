@@ -20,3 +20,14 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: -6
+
+      # Versión monocromo (a juego con el README) a partir del tema "dark"
+      - name: Generar tarjetas monocromo
+        run: |
+          sudo chown -R "$(id -u):$(id -g)" .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin "${{ github.ref_name }}" || true
+          python3 scripts/mono_cards.py
+          git add profile-summary-card-output/mono
+          git diff --cached --quiet || (git commit -m "Tarjetas monocromo" && git push)

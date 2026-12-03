@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="28" viewBox="0 0 860 28" role="img" aria-label="">
+<style>
+  .s { fill: none; stroke-linecap: round; stroke-dasharray: 1; animation: draw 2s ease-out both; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+</style>
+<defs>
+  <linearGradient id="f" x1="0" x2="1">
+    <stop offset="0" stop-color="#8a8a8a" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#8a8a8a" stop-opacity="1"/>
+    <stop offset="1" stop-color="#8a8a8a" stop-opacity="0"/>
+  </linearGradient>
+</defs>
+<path fill="none" stroke-linecap="round" d="M10,16 C220,4 420,26 600,12 S800,14 850,10" stroke="url(#f)" stroke-width="1.6"/>
+<path fill="none" stroke-linecap="round" d="M60,18 C260,10 460,22 640,15 S780,16 820,14" stroke="url(#f)" stroke-width="0.8"/>
+<circle cx="430" cy="15.5" r="3" fill="#8a8a8a"/>
+</svg>

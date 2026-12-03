@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="">
+<style>
+  .s { fill: none; stroke: #8a8a8a; stroke-linecap: round; stroke-dasharray: 1; animation: draw 2.4s ease-out both; }
+  @keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  text { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+</style>
+<defs>
+  <linearGradient id="m" x1="0" x2="0" y1="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="fadeUp"><rect width="860" height="90" fill="url(#m)"/></mask>
+</defs>
+<g mask="url(#fadeUp)">
+  <path class="s" pathLength="1" d="M367.1,100 C426.3,67.7 513.7,25.2 637.6,-4.5" stroke-width="1.52" stroke-opacity="0.51" style="animation-delay:0.00s"/>
+  <path class="s" pathLength="1" d="M673.7,100 C700.3,49.1 782.7,34.3 956.9,-8.7" stroke-width="2.37" stroke-opacity="0.68" style="animation-delay:0.07s"/>
+  <path class="s" pathLength="1" d="M548.5,100 C611.6,44.7 650.0,25.9 755.7,-4.3" stroke-width="1.04" stroke-opacity="0.22" style="animation-delay:0.14s"/>
+  <path class="s" pathLength="1" d="M377.5,100 C428.4,65.3 529.5,29.2 637.5,9.9" stroke-width="1.42" stroke-opacity="0.34" style="animation-delay:0.21s"/>
+  <path class="s" pathLength="1" d="M857.9,100 C947.6,65.2 1028.7,19.5 1085.5,-1.3" stroke-width="0.73" stroke-opacity="0.58" style="animation-delay:0.28s"/>
+  <path class="s" pathLength="1" d="M320.4,100 C399.6,51.6 516.2,35.4 520.4,-3.7" stroke-width="2.24" stroke-opacity="0.43" style="animation-delay:0.35s"/>
+  <path class="s" pathLength="1" d="M842.3,100 C890.1,42.2 1005.3,33.4 1074.7,-7.4" stroke-width="1.20" stroke-opacity="0.68" style="animation-delay:0.42s"/>
+  <path class="s" pathLength="1" d="M642.2,100 C670.5,47.4 752.3,11.8 937.9,-4.7" stroke-width="1.61" stroke-opacity="0.42" style="animation-delay:0.49s"/>
+  <path class="s" pathLength="1" d="M131.6,100 C202.8,43.9 296.0,13.5 382.1,-3.6" stroke-width="1.09" stroke-opacity="0.69" style="animation-delay:0.56s"/>
+  <path class="s" pathLength="1" d="M683.1,100 C724.4,66.5 804.1,21.8 985.6,9.3" stroke-width="0.78" stroke-opacity="0.69" style="animation-delay:0.63s"/>
+  <path class="s" pathLength="1" d="M151.9,100 C190.0,63.2 284.8,18.9 360.7,-7.3" stroke-width="1.65" stroke-opacity="0.32" style="animation-delay:0.70s"/>
+  <path class="s" pathLength="1" d="M501.2,100 C547.2,53.6 697.1,24.5 770.1,16.0" stroke-width="0.93" stroke-opacity="0.28" style="animation-delay:0.77s"/>
+  <path class="s" pathLength="1" d="M777.6,100 C854.8,47.5 896.6,32.2 1090.4,-4.1" stroke-width="2.31" stroke-opacity="0.64" style="animation-delay:0.84s"/>
+  <path class="s" pathLength="1" d="M503.2,100 C552.7,43.1 607.1,38.9 731.8,11.1" stroke-width="1.06" stroke-opacity="0.61" style="animation-delay:0.91s"/>
+</g>
+</svg>

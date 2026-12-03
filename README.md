@@ -1,20 +1,22 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0369a1,100:0ea5e9&height=200&section=header&text=Hola,%20soy%20V%C3%ADctor&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Backend%20%C2%B7%20APIs%20%C2%B7%20Bases%20de%20datos&descAlignY=58&descSize=18&animation=fadeIn" />
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=700&color=0EA5E9&center=true&vCenter=true&width=600&lines=Ingenier%C3%ADa+en+Sistemas+de+la+Informaci%C3%B3n+%40+UAM;Construyo+APIs+con+NestJS%2C+Express+y+FastAPI;Modelo+datos+en+PostgreSQL+y+SQL+Server;Rumbo+a+la+ciberseguridad+%F0%9F%94%90" />
+  <img src="./assets/hero.svg" alt="Víctor Alcocer — backend, APIs y bases de datos" width="100%" />
 </p>
 
 <p align="center">
-  <a href="mailto:victormateoalcocerlopez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/v%C3%ADctor-mateo-mi-3ba248316"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Managua,%20Nicaragua-0F172A?style=for-the-badge&logo=googlemaps&logoColor=0EA5E9" />
-  <img src="https://komarev.com/ghpvc/?username=katemyme&style=for-the-badge&color=0ea5e9&label=VISITAS" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=700&color=8A8A8A&center=true&vCenter=true&width=620&lines=Ingenier%C3%ADa+en+Sistemas+de+la+Informaci%C3%B3n+%40+UAM;Construyo+APIs+con+NestJS%2C+Express+y+FastAPI;Modelo+datos+en+PostgreSQL+y+SQL+Server;Rumbo+a+la+ciberseguridad" />
 </p>
 
----
+<p align="center">
+  <a href="mailto:victormateoalcocerlopez@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=F5F5F5" /></a>
+  <a href="https://www.linkedin.com/in/v%C3%ADctor-mateo-mi-3ba248316"><img src="https://img.shields.io/badge/LinkedIn-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F5F5F5" /></a>
+  <img src="https://img.shields.io/badge/Managua,%20Nicaragua-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=F5F5F5" />
+  <img src="https://komarev.com/ghpvc/?username=katemyme&style=for-the-badge&color=0a0a0a&label=VISITAS" />
+</p>
 
-##  `whoami`
+<img src="./assets/divider.svg" width="100%" />
+
+## `01 ·` whoami
 
 ```ts
 // victor.ts
@@ -38,38 +40,38 @@ const victor = {
 export default victor;
 ```
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-## Stack
+## `02 ·` stack
 
 <p align="center">
   <img src="./stack.svg" alt="TypeScript, Java, Python, Node.js, NestJS, Express, FastAPI, PostgreSQL, SQL Server, Supabase, React, Vite, Unity, C#, Git, Postman" width="100%" />
 </p>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-##  Proyectos destacados
+## `03 ·` proyectos destacados
 
 <table>
 <tr>
 <td colspan="2" valign="top">
 
-###  [NullRadt — Salud de astronautas en misiones espaciales](https://github.com/DTCarlox77/NullRadt)
+### ◉ [NullRadt — Salud de astronautas en misiones espaciales](https://github.com/DTCarlox77/NullRadt)
 **NASA Space Apps Challenge 2026** · equipo **AndroMajes**. Monitoreo médico y psicológico *offline-first* para tripulaciones en misiones largas: la app evalúa signos vitales en el dispositivo, funciona sin señal y sincroniza con un panel en Tierra para cirujanos de vuelo y control de misión.
 
 **Mi parte → backend y base de datos:** API REST con motor de estado y triaje, emergencias con escalamiento, enlace Tierra con retardo y cortes simulados, control de acceso por rol para datos confidenciales, migraciones SQL y simulador de datos sintéticos.
 
 `Node.js` `Express` `PostgreSQL` `JWT` `OpenAPI / Swagger` `Docker` `React Native (Expo)` `React`
 
-<a href="https://astro-health-api-81jd.onrender.com/api/docs"><img src="https://img.shields.io/badge/API%20en%20vivo-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" /></a>
-<img src="https://img.shields.io/badge/NASA%20Space%20Apps-2026-0B3D91?style=flat-square&logo=nasa&logoColor=white" />
+<a href="https://astro-health-api-81jd.onrender.com/api/docs"><img src="https://img.shields.io/badge/API%20en%20vivo-Swagger-F5F5F5?style=flat-square&logo=swagger&logoColor=0A0A0A&labelColor=0A0A0A" /></a>
+<img src="https://img.shields.io/badge/NASA%20Space%20Apps-2026-F5F5F5?style=flat-square&logo=nasa&logoColor=F5F5F5&labelColor=0A0A0A" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-###  [Sistema Esmeralda](https://github.com/katemyme/Esmeralda)
+### ◐ [Sistema Esmeralda](https://github.com/katemyme/Esmeralda)
 Sistema de **inventario, punto de venta y caja** para un negocio real con dos sucursales y bodega central: sesiones por equipo, devoluciones, reportes, tareas programadas y etiquetas con QR.
 
 `NestJS` `TypeScript` `Kysely` `PostgreSQL 16` `React` `PWA` `Playwright`
@@ -77,7 +79,7 @@ Sistema de **inventario, punto de venta y caja** para un negocio real con dos su
 </td>
 <td width="50%" valign="top">
 
-###  [Humania](https://github.com/katemyme/Humania)
+### ◑ [Humania](https://github.com/katemyme/Humania)
 Videojuego educativo sobre **derechos y dignidad de la mujer** para secundaria, con un **panel web para docentes** que gestiona salas y estudiantes.
 
 `Unity` `React` `Vite` `Supabase` `Edge Functions`
@@ -87,7 +89,7 @@ Videojuego educativo sobre **derechos y dignidad de la mujer** para secundaria, 
 <tr>
 <td width="50%" valign="top">
 
-### [Calculadora de Álgebra Lineal](https://github.com/katemyme/Calculadora-Algebra-Lineal)
+### ◒ [Calculadora de Álgebra Lineal](https://github.com/katemyme/Calculadora-Algebra-Lineal)
 Resuelve **Ax = b** con Gauss-Jordan en aritmética exacta, muestra RREF, pivotes y solución paramétrica; incluye módulo de **métodos numéricos** (bisección, graficador, errores de punto flotante).
 
 `Python` `FastAPI` `NumPy` `SymPy` `React` `Tailwind` `pytest`
@@ -95,7 +97,7 @@ Resuelve **Ax = b** con Gauss-Jordan en aritmética exacta, muestra RREF, pivote
 </td>
 <td width="50%" valign="top">
 
-###  [Learning Management System](https://github.com/katemyme/Learning-Management-System)
+### ◓ [Learning Management System](https://github.com/katemyme/Learning-Management-System)
 Plataforma de gestión de aprendizaje con **base de datos relacional** (constraints, vistas y triggers) y **API REST** por capas.
 
 `SQL Server` `Node.js` `Express` `Sequelize` `React` `Tailwind`
@@ -117,26 +119,28 @@ Plataforma de gestión de aprendizaje con **base de datos relacional** (constrai
 
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-##  En el radar
+## `04 ·` en el radar
 
--  Formándome en **ciberseguridad**: seguridad en APIs, autenticación y buenas prácticas.
-- Diseño de índices y optimización de consultas en PostgreSQL y SQL Server.
+```diff
++ Formándome en ciberseguridad: seguridad en APIs, autenticación y buenas prácticas
++ Diseño de índices y optimización de consultas en PostgreSQL y SQL Server
+```
 
----
+<img src="./assets/divider.svg" width="100%" />
 
-##  Actividad
+## `05 ·` actividad
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+<img src="./profile-summary-card-output/mono/0-profile-details.svg" width="100%" />
 
-<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="180" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="180" />
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" height="180" />
+<img src="./profile-summary-card-output/mono/3-stats.svg" height="180" />
+<img src="./profile-summary-card-output/mono/2-most-commit-language.svg" height="180" />
+<img src="./profile-summary-card-output/mono/1-repos-per-language.svg" height="180" />
 
-<img src="https://streak-stats.demolab.com?user=katemyme&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=katemyme&hide_border=true&background=0A0A0A&ring=F5F5F5&fire=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5&currStreakLabel=F5F5F5&sideLabels=8A8A8A&dates=5C5C5C&stroke=262626" />
 
 </div>
 
@@ -149,4 +153,4 @@ Plataforma de gestión de aprendizaje con **base de datos relacional** (constrai
 </p>
 
 <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:0369a1,100:0f172a&height=120&section=footer" />
+<img src="./assets/footer.svg" width="100%" />
